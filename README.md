@@ -49,7 +49,7 @@ START
 
 ## Setup & Usage
 
-### Run on Google Colab (Recommended)
+### Run on Google Colab 
 
 1. Open `Personalized_Learning_Swarm_StateGraph.ipynb` in Google Colab:
    `https://colab.research.google.com/github/<your-username>/S9_Task_Personalized_Learning_Swarm/blob/main/Personalized_Learning_Swarm_StateGraph.ipynb`
@@ -62,24 +62,3 @@ START
 3. Edit `learner_profile` in **Section 5** with your goal, level, interests, and schedule.
 4. Run all cells from top to bottom. At the end, `personalized_learning_roadmap.pdf` is saved and automatically downloaded.
 
-### Run Locally
-
-1. Clone this repository:
-   ```bash
-   git clone https://github.com/<your-username>/S9_Task_Personalized_Learning_Swarm.git
-   cd S9_Task_Personalized_Learning_Swarm
-   ```
-2. Create and activate a virtual environment:
-   ```bash
-   python -m venv .venv
-   # Windows:
-   .venv\Scripts\activate
-   # macOS/Linux:
-   source .venv/bin/activate
-   ```
-3. Install dependencies:
-   ```bash
-   pip install -r requirements.txt
-   ```
-4. Install [Ollama](https://ollama.com/), start the server (`ollama serve`), and pull the model (`ollama pull llama3.1:8b` or `ollama pull llama3.2:latest`).
-5. Open `Personalized_Learning_Swarm_StateGraph.ipynb` in Jupyter or VS Code and run all cells.
